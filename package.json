@@ -1,0 +1,14 @@
+{
+  "name": "nodejs-challenge",
+  "version": "1.0.0",
+  "description": "Arnica Interview - Node.js Coding Challenge",
+  "type": "module",
+  "scripts": {
+    "server": "node server.js",
+    "start": "node client.js",
+    "test": "node client.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
